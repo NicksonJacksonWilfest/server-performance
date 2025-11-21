@@ -15,6 +15,7 @@ A small shell script to collect basic server performance metrics and optionally 
 - Network tools for remote send (curl or netcat) if using remote export
 
 ## Installation
+1. git clone https://github.com/NicksonJacksonWilfest/server-performance.git
 1. Place the script in a directory on the server, e.g. /usr/local/bin/server-performance
 2. Make it executable:
     chmod +x /usr/local/bin/server-performance

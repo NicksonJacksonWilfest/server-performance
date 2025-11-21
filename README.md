@@ -72,3 +72,6 @@ None
 
 ## Made with ❤️ by:
 Distrodev
+
+## Project URL
+https://roadmap.sh/projects/server-stats
